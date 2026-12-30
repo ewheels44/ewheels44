@@ -1,0 +1,130 @@
+{
+  "user": "ewheels44",
+  "prompt": "ewheels44@git",
+  "joined": "2017-08-24",
+  "blocks": [
+    {
+      "cmd": "whoami",
+      "out": [
+        [
+          "blue",
+          "Ethan Wheeler"
+        ],
+        [
+          "text",
+          "Applied AI and AI solutions engineer. Chicago."
+        ]
+      ]
+    },
+    {
+      "cmd": "cat about.txt",
+      "out": [
+        [
+          "text",
+          "I'm building RavenEye, a computer vision system that shows"
+        ],
+        [
+          "text",
+          "sailors their sail shape in real time. I also make AI dependable"
+        ],
+        [
+          "text",
+          "enough for real work: agents with hard limits, retrieval I've"
+        ],
+        [
+          "text",
+          "tested, and local models I've benchmarked."
+        ]
+      ]
+    },
+    {
+      "cmd": "ls skills/",
+      "table": {
+        "head": [
+          "Area",
+          "What I work with"
+        ],
+        "widths": [
+          12,
+          51
+        ],
+        "rows": [
+          [
+            "Vision",
+            "segmentation, object detection, edge inference"
+          ],
+          [
+            "AI agents",
+            "Claude Code, MCP servers, multi-agent teams"
+          ],
+          [
+            "Guardrails",
+            "hooks, sandboxes, approval gates, run traces"
+          ],
+          [
+            "Retrieval",
+            "RAG, GraphRAG, embeddings, LlamaIndex, Qdrant"
+          ],
+          [
+            "Local AI",
+            "MLX, quantized models, inference benchmarks"
+          ],
+          [
+            "Languages",
+            "Python, Rust, TypeScript, C, C++"
+          ],
+          [
+            "Apps",
+            "FastAPI, React, Next.js, AWS, Linux"
+          ]
+        ]
+      }
+    },
+    {
+      "cmd": "ls projects/",
+      "pairs": [
+        [
+          "raveneye",
+          "computer vision for sailboats"
+        ],
+        [
+          "agent-guardrails",
+          "rules AI agents can't talk past"
+        ],
+        [
+          "agent-start-here",
+          "one morning page for every project"
+        ],
+        [
+          "mlx-inference-bench",
+          "what serving a local model costs"
+        ],
+        [
+          "ecode-provider-pin-fallback",
+          "8-line fix for a silent reroute"
+        ]
+      ]
+    },
+    {
+      "cmd": "cat agent-guardrails/results.txt",
+      "out": [
+        [
+          "text",
+          "96 worker runs, 985 closeout checks, 47 failures caught"
+        ],
+        [
+          "dim",
+          "Nov 13 to Dec 5, 2026"
+        ]
+      ]
+    },
+    {
+      "cmd": "git status",
+      "stats": true
+    },
+    {
+      "cmd": "uptime",
+      "uptime": true
+    }
+  ]
+}
